@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GIS AI Education Platform Design System */
+
+@layer base {
+  :root {
+    /* AI-inspired color palette */
+    --background: 0 0% 100%;
+    --foreground: 221 83% 7%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 221 83% 7%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 83% 7%;
+    
+    /* AI Primary - Deep Blue */
+    --primary: 221 83% 15%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 221 83% 25%;
+    
+    /* AI Secondary - Electric Blue */
+    --secondary: 217 91% 96%;
+    --secondary-foreground: 221 83% 15%;
+    
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    
+    /* AI Accent - Cyan */
+    --accent: 191 91% 90%;
+    --accent-foreground: 221 83% 15%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 221 83% 15%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    
+    /* AI specific gradients and effects for light mode */
+    --gradient-ai: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-ai-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--card)));
+    --shadow-ai: 0 10px 30px -10px hsl(var(--primary) / 0.2);
+    --shadow-ai-glow: 0 0 40px hsl(var(--primary-glow) / 0.3);
+  }
+
+  .dark {
+    /* Dark mode AI theme */
+    --background: 221 39% 6%;
+    --foreground: 0 0% 98%;
+    
+    --card: 221 39% 8%;
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 221 39% 8%;
+    --popover-foreground: 0 0% 98%;
+    
+    /* Dark Primary - Electric Blue */
+    --primary: 217 91% 70%;
+    --primary-foreground: 221 39% 6%;
+    --primary-glow: 217 91% 80%;
+    
+    /* Dark Secondary */
+    --secondary: 221 39% 12%;
+    --secondary-foreground: 0 0% 98%;
+    
+    --muted: 221 39% 12%;
+    --muted-foreground: 215 20% 65%;
+    
+    /* Dark Accent - Cyan */
+    --accent: 191 91% 20%;
+    --accent-foreground: 0 0% 98%;
+    
+    --destructive: 0 63% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 221 39% 15%;
+    --input: 221 39% 15%;
+    --ring: 217 91% 70%;
+    
+    /* AI specific gradients and effects */
+    --gradient-ai: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-ai-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--card)));
+    --shadow-ai: 0 10px 30px -10px hsl(var(--primary) / 0.3);
+    --shadow-ai-glow: 0 0 40px hsl(var(--primary-glow) / 0.4);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* AI Platform Custom Styles */
+@layer components {
+  .chat-bubble-user {
+    @apply bg-primary text-primary-foreground rounded-3xl rounded-br-md px-4 py-3 max-w-[80%] ml-auto;
+  }
+  
+  .chat-bubble-ai {
+    @apply bg-card border rounded-3xl rounded-bl-md px-4 py-3 max-w-[80%] mr-auto;
+  }
+  
+  .ai-gradient {
+    background: var(--gradient-ai);
+  }
+  
+  .ai-shadow {
+    box-shadow: var(--shadow-ai);
+  }
+  
+  .ai-glow {
+    box-shadow: var(--shadow-ai-glow);
+  }
+  
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow, var(--primary))));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .typing-indicator {
+    @apply flex space-x-1;
+  }
+  
+  .typing-dot {
+    @apply w-2 h-2 bg-muted-foreground rounded-full animate-pulse;
+    animation-delay: var(--delay);
+  }
+}
