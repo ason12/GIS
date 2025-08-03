@@ -1,0 +1,33 @@
+FastAPI + Alembic Setup Guide
+
+1. Create & activate virtual environment:
+   python -m venv venv
+   venv\Scripts\activate
+
+2. Run FastAPI server:
+   uvicorn main:app --reload
+
+3. Manage database migrations with Alembic:
+
+   - Create migration (auto detect changes):
+     alembic revision --autogenerate -m "Description"
+
+   - Apply all migrations:
+     alembic upgrade head
+
+   - Apply specific migration:
+     alembic upgrade <revision_id>
+
+   - Rollback last migration:
+     alembic downgrade -1
+
+   - Check current migration version:
+     alembic current
+
+   - View migration history:
+     alembic history
+
+For seeding the database:
+     python -m Database.seed.user_seeder
+
+Keep your database updated step-by-step using these commands!
