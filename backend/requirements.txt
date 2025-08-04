@@ -9,3 +9,8 @@ pydantic[email]
 passlib
 email-validator
 alembic
+python-jose[cryptography]
+python-multipart
+slowapi
+cryptography
+itsdangerous

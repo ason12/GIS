@@ -1,8 +1,8 @@
 from fastapi import FastAPI, Depends, HTTPException, status
 from sqlalchemy.orm import Session
-from Database.config.database import engine, get_db
-from Database.models.user_modal import Base, User
-from Database.schema.user_schema import UserCreate, UserResponse, UserListResponse, UserLogin
+from app.Database.config.database import engine, get_db
+from app.Database.models.user_modal import Base, User
+from app.schema.user_schema import UserCreate, UserResponse, UserListResponse, UserLogin
 from passlib.context import CryptContext
 
 # Password hashing

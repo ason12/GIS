@@ -1,7 +1,7 @@
 from sqlalchemy import Column, Integer, String, DateTime, Enum
 from sqlalchemy.sql import func
 import enum
-from Database.config.database import Base
+from app.Database.config.database import Base
 
 class UserRole(enum.Enum):
     SUPERADMIN = "superadmin"

@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
-from Database.config.database import SessionLocal
-from Database.models.user_modal import User, UserRole
+from app.Database.config.database import SessionLocal
+from app.Database.models.user_modal import User, UserRole
 from passlib.context import CryptContext
 
 # Password hashing
